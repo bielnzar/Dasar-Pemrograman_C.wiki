@@ -1,6 +1,6 @@
-# Percabangan
+# Percabangan Bahasa C
 
-### Apa itu percabangan?
+## Apa itu percabangan?
 Buat yang belum pernah belajar tentang algoritma dan flowchart, mungkin ini istilah yang baru pertama kamu dengar.
 
 Istilah ini sebenarnya untuk menggambarkan alur program yang bercabang.
@@ -15,7 +15,7 @@ Percabangan akan mampu membuat program berpikir dan menentukan tindakan sesuai d
 
 Bisa juga di artikan sebagai alur program yang bercabang untuk menjalankan suatu instruksi berdasarkan logika/kondisi yang ditetapkan.
 
-## Macam Percabangan Bahasa C
+# Macam Percabangan Bahasa C
 
 GAMBAR - MACAM PERCABANGAN
 
@@ -28,7 +28,7 @@ GAMBAR - MACAM PERCABANGAN
 
 Kita akan bedah satu persatu
 
-### Percabangan If
+## Percabangan If
 
 Percabangan `if` merupakan percabangan yang paling sederhana karena hanya memiliki satu blok pilihan saat kondisi bernilai benar.
 
