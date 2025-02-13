@@ -1,4 +1,4 @@
-# Percabangan Bahasa C
+# Percabangan
 
 ## Apa itu percabangan?
 Buat yang belum pernah belajar tentang algoritma dan flowchart, mungkin ini istilah yang baru pertama kamu dengar.
@@ -7,7 +7,7 @@ Istilah ini sebenarnya untuk menggambarkan alur program yang bercabang.
 
 Pada flow chart, logika `“jika.. maka”` digambarkan dalam bentuk cabang.
 
-GAMBAR - LOGIKA
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/1-1.png)
 
 Karena itu, ini disebut percabangan.
 
@@ -17,7 +17,7 @@ Bisa juga di artikan sebagai alur program yang bercabang untuk menjalankan suatu
 
 # Macam Percabangan Bahasa C
 
-GAMBAR - MACAM PERCABANGAN
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/1-2.png)
 
 1.	Percabangan IF
 2.	Percabangan if/else
@@ -32,7 +32,7 @@ Kita akan bedah satu persatu
 
 Percabangan `if` merupakan percabangan yang paling sederhana karena hanya memiliki satu blok pilihan saat kondisi bernilai benar.
 
-GAMBAR - PERCABANGAN IF
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/1-3.png)
 
 Sintaks yang digunakan dalam percabangan menggunakan `if` adalah sebagai berikut.
 
@@ -84,7 +84,7 @@ Percabangan if/else merupakan percabangan yang memiliki dua blok pilihan.
 
 Blok pilihan pertama untuk kondisi benar, dan pilihan kedua untuk kondisi salah (else).
 
-GAMBAR - IF ELSE
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/1-4.png)
 
 Sintaks yang digunakan dalam percabangan menggunakan if-else adalah sebagai berikut.
 
@@ -137,7 +137,7 @@ Percabangan `if/else/if` merupakan percabangan yang memiliki lebih dari dua blok
 
 Coba perhatikan flowchart berikut:
 
-GAMBAR IF ELSE IF
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/1-5.png)
 
 Sintaks yang digunakan dalam percabangan menggunakan if-else if adalah sebagai berikut.
 
