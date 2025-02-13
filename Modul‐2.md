@@ -94,7 +94,7 @@ Sehingga pada contoh di atas:
 - Setelah melakukan print hello world, variabel `i` akan di increment, dan kembali ke statement `while` untuk memeriksa apakah `i` masih kurang dari 10 setelah di-increment
 - Karena setelah `i` di-increment nilainya masih 1 dan kurang dari 10, maka `while` akan dijalankan lagi hingga `i` bernilai 10 yang berarti tidak memenuhi kondisi `while`.
 
-GAMBAR - PUSH UP
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/2-1.jpg)
 
 ## Perulangan Do-While
 
