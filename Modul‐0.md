@@ -115,11 +115,11 @@ int main(){
 
 # Variabel
 
-### Apa itu Variabel dan Tipe Data?
+## Apa itu Variabel dan Tipe Data?
 
 Variabel adalah sebuah tempat menyimpan sebuah nilai. Sementara tipe data adalah jenis nilai yang akan tersimpan dalam variabel.
 
-gambar - varibel
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/0-1.png)
 
 ## Aturan Penulisan Variabel pada C
 
@@ -201,7 +201,7 @@ int main(){
 
 Sesuai namanya, tipe data dasar adalah tipe data yang paling dasar dalam bahasa pemrograman C.
 
-GAMBAR - TYPE DATA
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/0-2.png)
 
 1. **Char** : adalah tipe data yang berisi 1 huruf atau 1 karakter. contoh: `'A', 'a', '3'`
 2. **Integer** : adalah tipe data yang berupa angka. contoh: `32, 1, 4`
@@ -273,7 +273,7 @@ Oleh sebab itu, ketika kita diharuskan untuk menuliskan `#include <stdio.h>` di 
 
 Berikut ini struktur dasar fungsi `printf()` :
 
-GAMBAR - PRINTF
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/0-3.png)
 
 Mari kita lihat contohnya :
 
@@ -297,13 +297,13 @@ int main(){
 
 > \n adalah simbol untuk membuat baris baru (new line)
 
-# Input Dasar
+## Input Dasar
 
 ## Fungsi scanf()
 
 adalah fungsi untuk mengambil input dari keyboard. Fungsi ini memiliki format seperti fungsi `printf()`.
 
-GAMBAR - PRINTF
+![github-small](https://github.com/bielnzar/Dasar-Pemrograman_C/blob/main/images/0-4.png)
 
 Contoh :
 
